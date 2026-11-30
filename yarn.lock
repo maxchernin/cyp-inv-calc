@@ -1608,19 +1608,19 @@
     clsx "^2.1.1"
     prop-types "^15.8.1"
 
-"@mui/core-downloads-tracker@^9.5.0":
-  version "9.5.0"
-  resolved "https://registry.yarnpkg.com/@mui/core-downloads-tracker/-/core-downloads-tracker-9.5.0.tgz#42d07b201a43020a579f448549462d60fe03db82"
+"@mui/core-downloads-tracker@^9.6.0":
+  version "9.6.0"
+  resolved "https://registry.yarnpkg.com/@mui/core-downloads-tracker/-/core-downloads-tracker-9.6.0.tgz#6513c19e084d1a7570a606909f35c2e2e5b2f7a3"
 
-"@mui/material@^9.5.0":
-  version "9.5.0"
-  resolved "https://registry.yarnpkg.com/@mui/material/-/material-9.5.0.tgz#914e2ed4013bd33801430d0781bf203263cc3ea7"
+"@mui/material@^9.6.0":
+  version "9.6.0"
+  resolved "https://registry.yarnpkg.com/@mui/material/-/material-9.6.0.tgz#c6aeab6ef488c3db967c8a533d2837673a8ec976"
   dependencies:
     "@babel/runtime" "^7.29.7 || ^8.0.5"
-    "@mui/core-downloads-tracker" "^9.5.0"
-    "@mui/system" "^9.5.0"
-    "@mui/types" "^9.5.0"
-    "@mui/utils" "^9.5.0"
+    "@mui/core-downloads-tracker" "^9.6.0"
+    "@mui/system" "^9.6.0"
+    "@mui/types" "^9.6.0"
+    "@mui/utils" "^9.6.0"
     "@popperjs/core" "^2.11.8"
     "@types/react-transition-group" "^4.4.12"
     clsx "^2.1.1"
@@ -1629,17 +1629,17 @@
     react-is "^19.3.0"
     react-transition-group "^4.4.5"
 
-"@mui/private-theming@^9.5.0":
-  version "9.5.0"
-  resolved "https://registry.yarnpkg.com/@mui/private-theming/-/private-theming-9.5.0.tgz#fe3f6939fdf269438ab74b4a3696d82f72931c7a"
+"@mui/private-theming@^9.6.0":
+  version "9.6.0"
+  resolved "https://registry.yarnpkg.com/@mui/private-theming/-/private-theming-9.6.0.tgz#9e3577327381d9bab0347da0801428d7f0e40644"
   dependencies:
     "@babel/runtime" "^7.29.7 || ^8.0.5"
-    "@mui/utils" "^9.5.0"
+    "@mui/utils" "^9.6.0"
     prop-types "^15.8.1"
 
-"@mui/styled-engine@^9.5.0":
-  version "9.5.0"
-  resolved "https://registry.yarnpkg.com/@mui/styled-engine/-/styled-engine-9.5.0.tgz#bd6efd941a86a720845d4d99188c51cd8ee2e1c4"
+"@mui/styled-engine@^9.6.0":
+  version "9.6.0"
+  resolved "https://registry.yarnpkg.com/@mui/styled-engine/-/styled-engine-9.6.0.tgz#33df280607335b902677a1954bb9cb18d334eef0"
   dependencies:
     "@babel/runtime" "^7.29.7 || ^8.0.5"
     "@emotion/cache" "^11.14.0"
@@ -1648,22 +1648,22 @@
     csstype "^3.2.3"
     prop-types "^15.8.1"
 
-"@mui/system@^9.5.0":
-  version "9.5.0"
-  resolved "https://registry.yarnpkg.com/@mui/system/-/system-9.5.0.tgz#43db6b26b0cedefe4c0e452713a5150d0c9470ec"
+"@mui/system@^9.6.0":
+  version "9.6.0"
+  resolved "https://registry.yarnpkg.com/@mui/system/-/system-9.6.0.tgz#0259f853972fcf089a160a1a9da5981bf947e1f0"
   dependencies:
     "@babel/runtime" "^7.29.7 || ^8.0.5"
-    "@mui/private-theming" "^9.5.0"
-    "@mui/styled-engine" "^9.5.0"
-    "@mui/types" "^9.5.0"
-    "@mui/utils" "^9.5.0"
+    "@mui/private-theming" "^9.6.0"
+    "@mui/styled-engine" "^9.6.0"
+    "@mui/types" "^9.6.0"
+    "@mui/utils" "^9.6.0"
     clsx "^2.1.1"
     csstype "^3.2.3"
     prop-types "^15.8.1"
 
-"@mui/types@^9.5.0":
-  version "9.5.0"
-  resolved "https://registry.yarnpkg.com/@mui/types/-/types-9.5.0.tgz#a317cd2685505ac6194210b03c2c946f3923b5d1"
+"@mui/types@^9.6.0":
+  version "9.6.0"
+  resolved "https://registry.yarnpkg.com/@mui/types/-/types-9.6.0.tgz#1c64e63c569df09e5d9d807ba6b2c0e0a49f2bcb"
   dependencies:
     "@babel/runtime" "^7.29.7 || ^8.0.5"
 
@@ -1682,12 +1682,12 @@
     prop-types "^15.8.1"
     react-is "^19.0.0"
 
-"@mui/utils@^9.5.0":
-  version "9.5.0"
-  resolved "https://registry.yarnpkg.com/@mui/utils/-/utils-9.5.0.tgz#984e40fbbf2f17ba98a4d9268c5e855330e7041f"
+"@mui/utils@^9.6.0":
+  version "9.6.0"
+  resolved "https://registry.yarnpkg.com/@mui/utils/-/utils-9.6.0.tgz#5b94515452077237f8713685416bacc5c2535917"
   dependencies:
     "@babel/runtime" "^7.29.7 || ^8.0.5"
-    "@mui/types" "^9.5.0"
+    "@mui/types" "^9.6.0"
     "@types/prop-types" "^15.7.15"
     clsx "^2.1.1"
     prop-types "^15.8.1"
